@@ -1,0 +1,45 @@
+@'
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+settings.local.json
+
+# Node and Expo
+node_modules/
+.expo/
+dist/
+web-build/
+.metro-health-check*
+npm-debug.log*
+*.tsbuildinfo
+
+# Native builds and credentials
+.kotlin/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.apk
+*.aab
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+'@ | Set-Content -Encoding utf8 .gitignore
